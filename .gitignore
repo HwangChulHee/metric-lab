@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# 가상환경 (uv)
+.venv/
+venv/
+# uv.lock은 커밋한다 (재현 가능한 환경). 아래 줄은 의도적으로 비활성 상태
+# uv.lock
+
+# 패키징 / 빌드
+build/
+dist/
+*.egg-info/
+
+# 테스트 · 커버리지 · 캐시
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# 환경변수 (BaseSettings)
+.env
+.env.*
+!.env.example
+
+# 로그 · 실측 산출물
+*.log
+logs/
+# Locust 리포트, 프로파일링 결과 등 (요약 수치는 docs/experiments/에 문서로 남긴다)
+locust_report*.html
+*.speedscope.json
+*.svg.prof
+profiles/
+
+# DB · 데이터
+*.db
+*.sqlite3
+pgdata/
+
+# 에디터 · OS
+.idea/
+.vscode/
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
